@@ -5,7 +5,7 @@
 #define MyAppExeName "Launch-Pancake-Clicker.bat"
 
 [Setup]
-AppId={{B7E5C2A1-6D4F-4A8B-9C31-CKPANCAKE1001}
+AppId={{B7E5C2A1-6D4F-4A8B-9C31-7A2C1E100001}
 AppName={#MyAppName}
 AppVersion={#MyAppVersion}
 AppPublisher={#MyAppPublisher}
