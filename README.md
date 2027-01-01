@@ -40,6 +40,10 @@ https://huynhw19.github.io
 
 Made with 🥞 and 💜.
 
+## 🥞 Dedicated Pancake Download Page
+
+A separate download page is available at [pancake-download.html](https://huynhw19.github.io/Configkit-pancake-clicker/pancake-download.html) when GitHub Pages is enabled. It links to the Windows installer workflow, Pancake Clicker GitHub repository, and ConfigKit website. This is separate from the regular ConfigKit Downloads page.
+
 ## 🪟 VIP Pancake Windows Installer
 
 The repository includes a separate, pancake-themed Windows installer build:
