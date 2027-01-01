@@ -1,0 +1,24 @@
+🥞 WELCOME TO CONFIGKIT PANCAKE CLICKER VIP!
+
+A little pancake bakery is about to land on your Windows computer.
+
+WHAT THIS INSTALLER DOES
+• Installs the Pancake Clicker game files.
+• Adds a Start Menu shortcut.
+• Optionally adds a desktop shortcut.
+• Adds quick links to ConfigKit and the Pancake Clicker GitHub repository.
+
+HOW THE GAME OPENS
+Pancake Clicker is a lightweight HTML game. The shortcut opens the installed game in your default web browser. A modern browser is required.
+
+YOUR PROGRESS
+Game progress is saved by your browser on this device. Use the in-game Export Save option to make a backup before clearing browser data or changing browsers.
+
+FREE AND FRIENDLY
+No account, paid API, API key, or package installation is required.
+
+PROJECT LINKS
+ConfigKit: https://huynhw19.github.io
+Pancake Clicker GitHub: https://github.com/huynhw19/Configkit-pancake-clicker
+
+Have a lovely pancake day!
