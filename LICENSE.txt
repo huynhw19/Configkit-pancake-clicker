@@ -1,0 +1,7 @@
+ConfigKit Pancake Clicker
+
+Copyright (c) ConfigKit contributors.
+
+Unless otherwise stated in individual files, the project source is provided for personal, educational and non-commercial use. Third-party trademarks and platform names belong to their respective owners.
+
+The game is provided as-is, without warranty.
