@@ -1,0 +1,46 @@
+name: Build ConfigKit Pancake Clicker Windows Installer
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "index.html"
+      - "README.md"
+      - "installer/**"
+      - ".github/workflows/build-pancake-installer.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - name: Check out Pancake Clicker
+        uses: actions/checkout@v4
+
+      - name: Install Inno Setup
+        run: choco install innosetup --yes --no-progress
+
+      - name: Build the VIP Pancake installer
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force -Path dist | Out-Null
+          $compiler = "$env:ProgramFiles(x86)\Inno Setup 6\ISCC.exe"
+          if (-not (Test-Path $compiler)) {
+            $compiler = "$env:ProgramFiles\Inno Setup 6\ISCC.exe"
+          }
+          if (-not (Test-Path $compiler)) {
+            throw "Inno Setup compiler was not found."
+          }
+          & $compiler "installer\ConfigKitPancakeClicker.iss"
+          if ($LASTEXITCODE -ne 0) { throw "Inno Setup failed with exit code $LASTEXITCODE." }
+
+      - name: Upload VIP installer
+        uses: actions/upload-artifact@v4
+        with:
+          name: ConfigKit-Pancake-Clicker-VIP-Windows-Installer
+          path: dist/ConfigKit-Pancake-Clicker-VIP-Setup.exe
+          if-no-files-found: error
+          retention-days: 30
