@@ -1,7 +1,127 @@
-ConfigKit Pancake Clicker
+🥞 CONFIGKIT PANCAKE CLICKER — FRIENDLY PROJECT LICENSE
+=========================================================
 
 Copyright (c) ConfigKit contributors.
 
-Unless otherwise stated in individual files, the project source is provided for personal, educational and non-commercial use. Third-party trademarks and platform names belong to their respective owners.
+Welcome! This project is shared so people can explore, learn from, enjoy
+and make personal experiments with ConfigKit Pancake Clicker.
 
-The game is provided as-is, without warranty.
+This document describes the project's intended permissions and limits in
+plain language. It applies to the original ConfigKit Pancake Clicker
+project files unless a file contains a separate copyright or licence
+notice. Third-party software, services, names and trademarks remain
+subject to their own terms.
+
+1. PERSONAL AND EDUCATIONAL USE
+--------------------------------
+You may:
+- Download and run the project for personal use.
+- Play the game and keep your own local game saves.
+- Study the HTML, CSS and JavaScript to learn how the game works.
+- Use the project as an educational example when learning web development.
+- Make private modifications for your own learning or personal enjoyment.
+- Create backups of the project files for your personal use.
+
+2. WHAT YOU MAY NOT DO WITHOUT PERMISSION
+-----------------------------------------
+Unless you have written permission from the relevant copyright holder,
+you may not:
+- Sell the original project or a repackaged copy as your own product.
+- Redistribute modified or unmodified copies as a paid download.
+- Claim that you created the original ConfigKit Pancake Clicker project.
+- Remove or misrepresent existing copyright, attribution or licence notices.
+- Use ConfigKit names, logos or branding in a way that suggests official
+  endorsement of an unrelated product.
+- Present this project as an official product of another organisation.
+
+3. SHARING AND REDISTRIBUTION
+------------------------------
+This project is not released under an automatic open-source redistribution
+licence by this document. If you want to publish a fork, redistribute
+project files, include the game in another product, or use substantial
+parts of the source in a public project, ask the relevant copyright holder
+for permission first.
+
+You may share links to the official game and repository:
+- https://huynhw19.github.io/Configkit-pancake-clicker/
+- https://github.com/huynhw19/Configkit-pancake-clicker
+
+Linking to the official project is welcome. It is preferable to linking
+people to an unofficial repackaged copy.
+
+4. THIRD-PARTY MATERIAL
+-----------------------
+Names such as GitHub, Windows and Inno Setup belong to their respective
+owners. Their mention does not mean that those owners sponsor, approve or
+are affiliated with ConfigKit Pancake Clicker.
+
+Any third-party components or materials included in a future version may
+have their own licence terms. Those terms apply to the relevant material
+and are not replaced by this document.
+
+5. BRANDING AND PROJECT IDENTITY
+--------------------------------
+"ConfigKit" and "ConfigKit Pancake Clicker" identify this project and its
+associated work. Permission to use the source code for personal learning
+does not grant ownership of ConfigKit branding, logos, names or identity.
+
+Please do not imply that an unofficial copy, fork or modification is the
+official ConfigKit release.
+
+6. GAME SAVES AND USER DATA
+---------------------------
+Game progress is stored locally by the browser used to play the game.
+Users are responsible for keeping their own exported save backups.
+This project licence does not guarantee that browser data will always
+remain available or that saves will transfer automatically between
+devices or browsers.
+
+7. NO WARRANTY
+--------------
+The project is provided "AS IS" and "AS AVAILABLE", without warranties
+or guarantees of any kind, to the fullest extent permitted by applicable
+law.
+
+The contributors do not promise that the game will be uninterrupted,
+error-free, compatible with every device or browser, or suitable for
+every purpose. Use the project at your own discretion.
+
+8. LIMITATION OF LIABILITY
+---------------------------
+To the fullest extent permitted by applicable law, the contributors are
+not liable for loss or damage arising from use of, inability to use, or
+modification of this project. Nothing in this document excludes rights
+or remedies that cannot legally be excluded under applicable law.
+
+9. CHANGES TO THIS LICENCE
+---------------------------
+The project may publish updated versions of this licence for future
+releases. A change will not silently rewrite the terms that applied to
+a copy already received; the applicable terms should be read with the
+version of the project being used.
+
+10. PERMISSION QUESTIONS
+-------------------------
+For permission to redistribute, publish a fork, use substantial project
+material in another product, or discuss another use not covered above,
+contact the project owner through the official ConfigKit website or
+GitHub repository.
+
+OFFICIAL LINKS
+--------------
+ConfigKit website:
+https://huynhw19.github.io
+
+Pancake Clicker repository:
+https://github.com/huynhw19/Configkit-pancake-clicker
+
+Pancake Clicker game:
+https://huynhw19.github.io/Configkit-pancake-clicker/
+
+Pancake Download page:
+https://huynhw19.github.io/Configkit-pancake-clicker/pancake-download.html
+
+---------------------------------------------------------
+Thank you for supporting friendly, creative pancake projects.
+
+🥞 Keep it kind. Keep it creative. Keep it ConfigKit. 💜
