@@ -39,3 +39,19 @@ https://huynhw19.github.io
 ---
 
 Made with 🥞 and 💜.
+
+## 🪟 VIP Pancake Windows Installer
+
+The repository includes a separate, pancake-themed Windows installer build:
+
+- **Installer name:** `ConfigKit-Pancake-Clicker-VIP-Setup.exe`
+- **Build workflow:** `.github/workflows/build-pancake-installer.yml`
+- **Installer recipe:** `installer/ConfigKitPancakeClicker.iss`
+- **Friendly welcome guide:** `installer/WELCOME.txt`
+- **Launcher:** `installer/Launch-Pancake-Clicker.bat`
+
+The Windows GitHub Actions workflow builds the installer and uploads it as an Actions artifact for 30 days. Run it from the repository's **Actions** tab using **Build ConfigKit Pancake Clicker Windows Installer**. This is a dedicated Pancake Clicker installer—not the normal ConfigKit Downloads installer.
+
+The installer copies the game files onto Windows, adds a Start Menu shortcut, and can add a desktop shortcut. It opens the local HTML game in the computer's default web browser; a modern browser is required. Game progress is stored by the browser, so use **Export save** for backups. The installer is not a standalone browser or a native game engine.
+
+**Project links:** [Pancake Clicker on GitHub](https://github.com/huynhw19/Configkit-pancake-clicker) · [ConfigKit website](https://huynhw19.github.io)
