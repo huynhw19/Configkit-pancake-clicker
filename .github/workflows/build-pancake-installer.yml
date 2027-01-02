@@ -21,21 +21,51 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Install Inno Setup
+        shell: pwsh
         run: choco install innosetup --yes --no-progress
 
-      - name: Build the VIP Pancake installer
+      - name: Locate Inno Setup and build the VIP Pancake installer
         shell: pwsh
         run: |
-          New-Item -ItemType Directory -Force -Path dist | Out-Null
-          $compiler = "$env:ProgramFiles(x86)\Inno Setup 6\ISCC.exe"
-          if (-not (Test-Path $compiler)) {
-            $compiler = "$env:ProgramFiles\Inno Setup 6\ISCC.exe"
+          $ErrorActionPreference = "Stop"
+          $compiler = (Get-Command "ISCC.exe" -ErrorAction SilentlyContinue).Source
+          if (-not $compiler) {
+            $candidates = @(
+              "$env:ProgramFiles(x86)\Inno Setup 6\ISCC.exe",
+              "$env:ProgramFiles\Inno Setup 6\ISCC.exe",
+              "$env:ChocolateyInstall\lib\innosetup\tools\ISCC.exe"
+            )
+            $compiler = $candidates | Where-Object { $_ -and (Test-Path $_) } | Select-Object -First 1
           }
-          if (-not (Test-Path $compiler)) {
-            throw "Inno Setup compiler was not found."
+          if (-not $compiler) {
+            $searchRoots = @("$env:ProgramFiles(x86)", "$env:ProgramFiles", "$env:ChocolateyInstall\lib")
+            foreach ($root in $searchRoots) {
+              if ($root -and (Test-Path $root)) {
+                $found = Get-ChildItem -Path $root -Filter "ISCC.exe" -File -Recurse -ErrorAction SilentlyContinue | Select-Object -First 1
+                if ($found) {
+                  $compiler = $found.FullName
+                  break
+                }
+              }
+            }
           }
+          if (-not $compiler) {
+            throw "Inno Setup compiler (ISCC.exe) could not be located after installation."
+          }
+          Write-Host "Using Inno Setup compiler: $compiler"
           & $compiler "installer\ConfigKitPancakeClicker.iss"
-          if ($LASTEXITCODE -ne 0) { throw "Inno Setup failed with exit code $LASTEXITCODE." }
+          if ($LASTEXITCODE -ne 0) {
+            throw "Inno Setup failed with exit code $LASTEXITCODE."
+          }
+          $installer = "dist\ConfigKit-Pancake-Clicker-VIP-Setup.exe"
+          if (-not (Test-Path $installer)) {
+            throw "Expected installer was not created: $installer"
+          }
+          $size = (Get-Item $installer).Length
+          if ($size -lt 100000) {
+            throw "The Pancake Clicker installer is unexpectedly small ($size bytes)."
+          }
+          Write-Host "Verified installer: $installer ($size bytes)"
 
       - name: Upload VIP installer
         uses: actions/upload-artifact@v4
